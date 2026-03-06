@@ -13,3 +13,11 @@ const date ="2025-03-15";
 const pat = date.split("-")
 const fdata = (`${pat[2]}.${pat[1]}.${pat[0]}`)
 console.log(fdata);
+
+// 4
+const text = "Node.js разработчик";
+console.log(text.startsWith("Node"));
+console.log(text.endsWith("разработчик"));
+
+// 5 
+console.log("42".padStart(8, "0"))
